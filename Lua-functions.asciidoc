@@ -1,0 +1,11 @@
+Here is a functional list of lua functions employed in Project Foxclaw.
+
+GLOBAL VARIABLES:
+- MainScene = The currently loaded scene. ALWAYS use MainScene. NEVER create a new SCENE instance.
+
+GLOBAL FUNCTIONS:
+- SCENE functions:
+
+- MESH functions:
+
+- PARTICLE functions:
