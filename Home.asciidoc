@@ -1,2 +1,4 @@
 Welcome to the Project-Foxclaw wiki!
 ====================================
+
+To access the pre-compiled windows libraries used on Project Foxclaw, you can go here http://www.jcamtech.com/ProjectFoxclaw[Project Foxclaw Libs]. 
