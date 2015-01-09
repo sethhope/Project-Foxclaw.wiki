@@ -67,7 +67,7 @@ Returns the object that the script is attached to. Returns 0 if not attached.
 *   Scene:removeObject(number id) - removes object (id)
 *   Scene:setTimeScale(number timescale (defaults to 0.004)) - sets the physics timescale. Useful for faster or slower physics.
 *   Scene:getTimeScale() - returns the current physics timescale.
-
+*   Scene:addButton(string title, string mouseover, number x1, number y1, number x2, number y2, number parentID, string scriptFilename) - Adds a button with text (title) and mouseover text of (mouseover) at (x1, y1, x2, y2). Runs the "onClick" function in the script at (scriptFilename)
 ## MESH
 
 *   <div>Mesh:setPos(number x, number y, number z) - Sets position of Mesh.</div>
