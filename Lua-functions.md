@@ -1,4 +1,5 @@
 <body>
+<HTML>
 <HEAD>
 	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=windows-1252">
 	<TITLE></TITLE>
@@ -6,7 +7,7 @@
 	<META NAME="AUTHOR" CONTENT="Seth Hope">
 	<META NAME="CREATED" CONTENT="20150315;21521739">
 	<META NAME="CHANGEDBY" CONTENT="Seth Hope">
-	<META NAME="CHANGED" CONTENT="20150320;20532730">
+	<META NAME="CHANGED" CONTENT="20150320;21361644">
 	<STYLE TYPE="text/css">
 	<!--
 		@page { margin: 0.79in }
@@ -15,22 +16,12 @@
 		H1.western { font-family: "Arial", sans-serif; font-size: 16pt }
 		H1.cjk { font-family: "Microsoft YaHei"; font-size: 16pt }
 		H1.ctl { font-family: "Mangal"; font-size: 16pt }
-		H2 { margin-bottom: 0.08in }
-		H2.western { font-family: "Arial", sans-serif; font-size: 14pt; font-style: italic }
-		H2.cjk { font-family: "Microsoft YaHei"; font-size: 14pt; font-style: italic }
-		H2.ctl { font-family: "Mangal"; font-size: 14pt; font-style: italic }
 		TD P { margin-bottom: 0in }
-		H3 { margin-bottom: 0.08in }
-		H3.western { font-family: "Arial", sans-serif }
-		H3.cjk { font-family: "Microsoft YaHei" }
-		H3.ctl { font-family: "Mangal" }
-		H4 { margin-bottom: 0.08in }
-		H4.western { font-family: "Arial", sans-serif; font-size: 11pt; font-style: italic }
-		H4.cjk { font-family: "Microsoft YaHei"; font-size: 11pt; font-style: italic }
-		H4.ctl { font-family: "Mangal"; font-size: 11pt; font-style: italic }
+		A:link { so-language: zxx }
 	-->
 	</STYLE>
 </HEAD>
+<BODY LANG="en-US" DIR="LTR">
 
 # Funcitons
 
@@ -41,29 +32,27 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-## CLASS
+<FONT FACE="Arial, sans-serif">CLASS</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-## FUNCTION
+<FONT FACE="Arial, sans-serif">FUNCTION</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-## DESCRIPTION
+<FONT FACE="Arial, sans-serif">DESCRIPTION</FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### Globals
+<FONT FACE="Arial, sans-serif">Globals</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -91,7 +80,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### SCENE
+<FONT FACE="Arial, sans-serif">SCENE</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -984,7 +973,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### OBJECT
+<FONT FACE="Arial, sans-serif">OBJECT</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -1257,7 +1246,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### MESH
+<FONT FACE="Arial, sans-serif">MESH</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -1273,15 +1262,15 @@
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Mesh:addCollider(SCENE
-			MainScene, string type (see types chart), number mass)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Mesh:addCollider(SCENE
+			MainScene, string type (see types chart), number mass)</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Creates
-			a collider on Mesh of (type) and (mass).</SPAN></SPAN></FONT></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Creates
+			a collider on Mesh of (type) and (mass).</SPAN></SPAN></FONT></FONT></FONT>
 
 		</TD>
 	</TR>
@@ -1291,66 +1280,46 @@
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Mesh:toObject()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Mesh:toObject()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			the OBJECT type of Mesh.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			the OBJECT type of Mesh.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### ANIMATED MESH
+<FONT FACE="Arial, sans-serif">ANIMATED MESH</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-### INHERITS ALL FUNCTIONS FROM MESH
+<FONT FACE="Arial, sans-serif">INHERITS ALL FUNCTIONS FROM MESH</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">AnimatedMesh:setFrameLoop(number
-			first, number last)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the animation frame range of the current animation.</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">AnimatedMesh:setFrameLoop(number
+			first, number last)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">AnimatedMesh:setSpeed(number
-			fps)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the speed of the animation in Frames per Second.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the animation frame range of the current animation.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1358,32 +1327,17 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### PARTICLE
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">AnimatedMesh:setSpeed(number
+			fps)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-		</TD>
-		<TD WIDTH=33%>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setAge(number
-			minAge, number maxAge)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the minimum and maximum age of particles.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the speed of the animation in Frames per Second.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1391,40 +1345,67 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+<FONT FACE="Arial, sans-serif">PARTICLE</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setColors(number
+		</TD>
+		<TD WIDTH=33%>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setAge(number
+			minAge, number maxAge)</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the minimum and maximum age of particles.</SPAN></SPAN></FONT></FONT>
+			</FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setColors(number
 			r1, number g1, number b1, number a1, number r2, number g2, number
-			b2, number a2)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			b2, number a2)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
 			the color tint of the particles as they progress through their
-			age.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			age.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setDirection(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setDirection(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the direciton in which the particles are emitted.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the direciton in which the particles are emitted.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1432,19 +1413,17 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setRate(number
+			minRate, number maxRate)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setRate(number
-			minRate, number maxRate)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the minimum and maximum rate of particle emissions.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the minimum and maximum rate of particle emissions.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1452,19 +1431,17 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setSize(number
+			minSize, &nbsp;number maxSize)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:setSize(number
-			minSize, &nbsp;number maxSize)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the minimum and maximum size of particles.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the minimum and maximum size of particles.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1472,20 +1449,17 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:addAffector(string
+			affector (see affectors table))</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:addAffector(string
-			affector (see affectors table))</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
-			an affector to the current particle system.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
+			an affector to the current particle system.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1493,47 +1467,42 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:addCollider(SCENE
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:addCollider(SCENE
 			MainScene, string type (see OBJECT collider types table), number
-			mass)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			mass)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
-			a collider to the particle system</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:toObject()</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			OBJECT type of Particle.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
+			a collider to the particle system</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### SOUND
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Particle:toObject()</SPAN></SPAN></FONT></FONT>
+			</FONT>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			OBJECT type of Particle.</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif">SOUND</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -1546,59 +1515,53 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:load(string
-			filename, number x, number y, number z, number loop(0-1))</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:load(string
+			filename, number x, number y, number z, number loop(0-1))</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Loads
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Loads
 			sound (filename) and plays it at (x, y, z). If loop = 1, it will
-			loop the track.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			loop the track.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:stop()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:stop()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Stops
-			Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Stops
+			Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:isPlaying()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:isPlaying()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			1 if Sound is playing. Returns 0 otherwise.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			1 if Sound is playing. Returns 0 otherwise.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1606,260 +1569,232 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setVolume(number
+			volume)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setVolume(number
-			volume)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the volume of Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the volume of Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setPosition(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setPosition(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the position of the sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the position of the sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setDropoff(number
+			minDistance, number maxDistance)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:setDropoff(number
-			minDistance, number maxDistance)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the dropoff of the sound.</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableChorus(number
+			wetDryMix, number depth, number feedback, number frequency)</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the dropoff of the sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
+			chorus effect on Sound</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableChorus(number
-			wetDryMix, number depth, number feedback, number frequency)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableChorus()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
-			chorus effect on Sound</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
+			the chorus effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableCompressor(number
+			gain, number attack, number release)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableChorus()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
+			a compressor effect on Sound</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableCompressor()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
-			the chorus effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
+			compressor effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableCompressor(number
-			gain, number attack, number release)</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
-			a compressor effect on Sound</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableCompressor()</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
-			compressor effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableDistortion(number
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableDistortion(number
 			gain, number edge, number PostEQCenterFreq, number
-			PostEQBandwidth, number preLowPassCutoff)</SPAN></SPAN></FONT></FONT></FONT>
+			PostEQBandwidth, number preLowPassCutoff)</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
-			Distortion effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
+			Distortion effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableDistortion()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableDistortion()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
-			distortion effect.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
+			distortion effect.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableEcho(number
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableEcho(number
 			wetDryMix, number feedback, number leftDelay, number rightDelay,
-			number PanDelay)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			number PanDelay)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
-			Echo effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableEcho()</SPAN></SPAN></FONT></FONT></FONT></FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
-			Echo Effect on Sound</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
+			Echo effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableEcho()</SPAN></SPAN></FONT></FONT></FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableReverb(number
-			gain, number reverbMix, number reverbTime, number highFreqRTRatio)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
+			Echo Effect on Sound</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:enableReverb(number
+			gain, number reverbMix, number reverbTime, number highFreqRTRatio)</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
-			Reverb effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Enables
+			Reverb effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableReverb()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sound:disableReverb()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
-			Reverb effect on Sound.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Disables
+			Reverb effect on Sound.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### EMPTY OBJECT
+<FONT FACE="Arial, sans-serif">EMPTY OBJECT</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -1872,20 +1807,18 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">EmptyObject:addCollider(SCENE
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">EmptyObject:addCollider(SCENE
 			MainScene, string type(see Object Collider Types table), number
-			mass)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+			mass)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
-			a collider to the EmptyObject of (type) and (mass)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
+			a collider to the EmptyObject of (type) and (mass)</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -1893,26 +1826,24 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">EmptyObject:toObject()</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">EmptyObject:toObject()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			OBJECT type of EmptyObject.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			OBJECT type of EmptyObject.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### CAMERA
+<FONT FACE="Arial, sans-serif">CAMERA</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -1928,132 +1859,116 @@
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setFOV(number
-			fov)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setFOV(number
+			fov)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the Field of View of the camera.</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-	</TR>
-	<TR VALIGN=TOP>
-		<TD WIDTH=33%>
-
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:getFOV()</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			the Field of View of the camera</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the Field of View of the camera.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setClipping(number
-			nearClipping, number farClipping)</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:getFOV()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the near and far clipping distances.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			the Field of View of the camera</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setClipping(number
+			nearClipping, number farClipping)</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the near and far clipping distances.</SPAN></SPAN></FONT></FONT> </FONT>
+
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=33%>
+
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:getClipping()</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
-	</TR>
-	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:getClipping()</SPAN></SPAN></FONT></FONT></FONT>
-			</FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
-			(nearClipping, farClipping).</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Returns
+			(nearClipping, farClipping).</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setTarget(OBJECT
+			target)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setTarget(OBJECT
-			target)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			camera target to (target)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			camera target to (target)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setAspect(number
+			ratio)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setAspect(number
-			ratio)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the camera aspect ratio.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the camera aspect ratio.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setOffset(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setOffset(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
-			an offset value to the camera's position. Useful for FPS camera.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Adds
+			an offset value to the camera's position. Useful for FPS camera.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -2061,26 +1976,22 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setPosition(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Camera:setPosition(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the camera position.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the camera position.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2097,8 +2008,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-#### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2117,8 +2026,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2133,8 +2040,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2153,7 +2058,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### LIGHT
+<FONT FACE="Arial, sans-serif">LIGHT</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2165,8 +2070,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2185,8 +2088,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2202,8 +2103,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2221,8 +2120,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2239,7 +2136,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### TERRAIN
+<FONT FACE="Arial, sans-serif">TERRAIN</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2251,8 +2148,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2271,8 +2166,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2288,8 +2181,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2308,8 +2199,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2327,8 +2216,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2344,8 +2231,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2363,26 +2248,24 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif">Terrain:addCollider(<FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">SCENE
+			MainScene, string type (see types chart), number mass)</SPAN></SPAN></FONT></FONT></FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif">Terrain:addCollider(<FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">SCENE
-			MainScene, string type (see types chart), number mass)</SPAN></SPAN></FONT></FONT></FONT></FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Creates
-			a collider on Terrain of (type) and (mass).</SPAN></SPAN></FONT></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Creates
+			a collider on Terrain of (type) and (mass).</SPAN></SPAN></FONT></FONT></FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### COLLIDER
+<FONT FACE="Arial, sans-serif">COLLIDER</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2395,76 +2278,68 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setVelocity(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setVelocity(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			velocity of Collider.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			velocity of Collider.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif">Collider:setAVelocity<FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">(number
+			x, number y, number z)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif">Collider:setAVelocity<FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">(number
-			x, number y, number z)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			angular velocity of Collider.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			angular velocity of Collider.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setFriction(number
+			friciton)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setFriction(number
-			friciton)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the friction of Collider</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the friction of Collider</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setDamping(lDamping,
+			aDamping)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setDamping(lDamping,
-			aDamping)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the linear and angular damping of Collider.</SPAN></SPAN></FONT></FONT></FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the linear and angular damping of Collider.</SPAN></SPAN></FONT></FONT>
 			</FONT>
 
 		</TD>
@@ -2472,26 +2347,22 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
+		</TD>
+		<TD WIDTH=33%>
+
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setMass(number
+			mass)</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 		<TD WIDTH=33%>
 
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Collider:setMass(number
-			mass)</SPAN></SPAN></FONT></FONT></FONT> </FONT>
-
-		</TD>
-		<TD WIDTH=33%>
-
-<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT FACE="Helvetica Neue, Helvetica, Segoe UI, Arial, freesans, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
-			the mass of Collider.</SPAN></SPAN></FONT></FONT></FONT> </FONT>
+<FONT FACE="Arial, sans-serif"><FONT COLOR="#333333"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Sets
+			the mass of Collider.</SPAN></SPAN></FONT></FONT> </FONT>
 
 		</TD>
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2510,8 +2381,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2528,8 +2397,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2548,8 +2415,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2566,8 +2431,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2586,7 +2449,7 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### GUI
+<FONT FACE="Arial, sans-serif">GUI</FONT>
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2598,8 +2461,6 @@
 	</TR>
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
-
-### 
 
 		</TD>
 		<TD WIDTH=33%>
@@ -2617,8 +2478,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2635,8 +2494,6 @@
 	<TR VALIGN=TOP>
 		<TD WIDTH=33%>
 
-### 
-
 		</TD>
 		<TD WIDTH=33%>
 
@@ -2650,6 +2507,9 @@
 		</TD>
 	</TR>
 </TABLE>
+
+</BODY>
+</HTML>
 
 <table align="left" border="1" cellpadding="1" cellspacing="1" style="width: 500px;">
 	<caption>Character Functions</caption>
